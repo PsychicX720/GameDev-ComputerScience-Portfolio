@@ -5,7 +5,7 @@
     "branch": "cms-development",
     "base_url": "https://api.netlify.com",
     "auth_endpoint": "auth",
-    "site_domain": "REPLACE-WITH-YOUR-DEV-SITE.netlify.app",
+    "site_domain": "gamedev-computerscience-portfolio.netlify.app",
     "auth_scope": "public_repo"
   },
   "media_folder": "assets/uploads",
