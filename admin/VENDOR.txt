@@ -1,0 +1,4 @@
+Decap CMS 3.19.0
+Source: https://unpkg.com/decap-cms@3.19.0/dist/decap-cms.js
+License: MIT
+https://github.com/decaporg/decap-cms/blob/master/LICENSE
