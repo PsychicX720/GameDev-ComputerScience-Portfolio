@@ -297,16 +297,6 @@
       "video": "",
       "description": "Developed a calculator application supporting common mathematical operations while applying programming logic, user input handling, and application development concepts.",
       "category": "technical"
-    },
-    {
-      "order": 10,
-      "title": "CMS Test Project",
-      "category": "shipped",
-      "description": "Temporary project to test the portfolio editor.",
-      "cover": {
-        "image": "assets/uploads/personal-portrait.jpg",
-        "alt": "My Portrait"
-      }
     }
   ]
 }
