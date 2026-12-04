@@ -43,6 +43,26 @@
               "widget": "text"
             },
             {
+              "label": "About Photo",
+              "name": "aboutPhoto",
+              "widget": "image",
+              "required": false,
+              "hint": "Upload or replace your portrait. Remove the image to hide it."
+            },
+            {
+              "label": "Position Your Photo",
+              "name": "aboutPhotoCrop",
+              "widget": "portrait-position",
+              "required": false
+            },
+            {
+              "label": "About Photo Description",
+              "name": "aboutPhotoAlt",
+              "widget": "string",
+              "required": false,
+              "default": "Portrait of Nicholas Burtram"
+            },
+            {
               "label": "Skills",
               "name": "skills",
               "widget": "list",

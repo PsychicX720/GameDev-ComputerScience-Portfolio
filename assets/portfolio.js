@@ -81,6 +81,24 @@
     }
     for(const [selector,key] of [['.hero h1','name'],['.nav-name','name'],['.hero h2','subtitle'],['.hero p','intro'],['#contact .section-heading p','contactText'],['footer','footer']]) document.querySelector(selector).textContent=data[key] || '';
     const about=el('div'); paragraphs(about,data.about); document.querySelector('.about-card').replaceChildren(...about.childNodes);
+    const portraitURL = safeURL(data.aboutPhoto, true);
+    if (portraitURL) {
+      const frame = el('div', 'about-portrait');
+      frame.style.cssText = 'width:140px;height:140px;margin:28px auto 0;border-radius:50%;overflow:hidden;border:2px solid var(--accent);position:relative';
+      const portrait = el('img');
+      let crop = {};
+      try { crop = JSON.parse(data.aboutPhotoCrop || '{}') || {}; } catch { /* Use default framing. */ }
+      const horizontal = Math.min(100, Math.max(0, Number(crop.x ?? 50) || 0));
+      const zoom = Math.min(3, Math.max(1, Number(crop.zoom ?? data.aboutPhotoZoom) || 2));
+      const position = Math.min(100, Math.max(0, Number(crop.y ?? data.aboutPhotoPosition ?? 20) || 0));
+      portrait.src = portraitURL;
+      portrait.alt = data.aboutPhotoAlt || ('Portrait of ' + data.name);
+      portrait.width = 140; portrait.height = 140;
+      portrait.style.cssText = 'display:block;width:100%;height:100%;object-fit:cover;object-position:' + horizontal + '% ' + position + '%;transform:scale(' + zoom + ');transform-origin:' + horizontal + '% ' + position + '%';
+      portrait.addEventListener('error', () => frame.remove());
+      frame.append(portrait);
+      document.querySelector('.about-card').append(frame);
+    }
     document.querySelector('.skills-grid').replaceChildren(...data.skills.map(s=>el('div','skill',s)));
     const contact=document.querySelector('#contact .button'); contact.textContent=data.contactLabel || 'Email Me';
     contact.href='mailto:' + encodeURIComponent(data.email || '').replace(/%40/g,'@');
