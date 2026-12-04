@@ -24,19 +24,10 @@
   ],
   "contactText": "Interested in discussing game development, programming opportunities, or my projects? Feel free to contact me by email.",
   "email": "nick11@windstream.net",
-  "contactLabel": "Email Me",
+  "contactLabel": "Contact Me",
   "footer": "© 2026 Nicholas Burtram | Game Development Portfolio",
   "projects": [
     {
-      "title": "Misreflection",
-      "category": "featured",
-      "order": 10,
-      "type": "Game Development • AI • Multiplayer",
-      "description": "Developed in Unity 6, Misreflection is a mirror-maze game featuring AI-controlled opponents for single-player gameplay, character customization, and online multiplayer functionality for playing with friends.\n\nThe project combines maze-based level design, artificial intelligence, player customization, and multiplayer gameplay systems to create an environment where reflections and navigation are central parts of the experience.",
-      "cover": {
-        "image": "assets/Images/misreflection-menu.png",
-        "alt": "Misreflection main menu"
-      },
       "details": [
         {
           "label": "Engine",
@@ -56,6 +47,8 @@
         }
       ],
       "galleryTitle": "Gameplay",
+      "technology": "",
+      "order": 10,
       "gallery": [
         {
           "image": "assets/Images/misreflection-gameplay.png",
@@ -63,20 +56,18 @@
           "caption": "Mirror-Maze Gameplay"
         }
       ],
-      "technology": "",
+      "cover": {
+        "image": "assets/Images/misreflection-menu.png",
+        "alt": "Misreflection main menu"
+      },
+      "title": "Misreflection",
+      "links": [],
+      "type": "Game Development • AI • Multiplayer",
       "video": "",
-      "links": []
+      "description": "Developed in Unity 6, Misreflection is a mirror-maze game featuring AI-controlled opponents for single-player gameplay, character customization, and online multiplayer functionality for playing with friends.\n\nThe project combines maze-based level design, artificial intelligence, player customization, and multiplayer gameplay systems to create an environment where reflections and navigation are central parts of the experience.",
+      "category": "featured"
     },
     {
-      "title": "Noble 6: Lone Wolf Survival",
-      "category": "featured",
-      "order": 20,
-      "type": "Non-Commercial Halo: Reach Fan Project",
-      "description": "Noble 6: Lone Wolf Survival is a non-commercial fan project developed in Unity 6 for a game jam and inspired by Halo: Reach.\n\nThe game is a top-down 3D wave-based survival shooter in which the player controls a Spartan fighting waves of Covenant enemies. The project focuses on combat systems, enemy encounters, survival mechanics, artificial intelligence, and fast-paced gameplay.",
-      "cover": {
-        "image": "assets/Images/noble6-menu.png",
-        "alt": "Noble 6 Lone Wolf Survival main menu"
-      },
       "details": [
         {
           "label": "Engine",
@@ -96,6 +87,8 @@
         }
       ],
       "galleryTitle": "Gameplay",
+      "technology": "",
+      "order": 20,
       "gallery": [
         {
           "image": "assets/Images/noble6-gameplay.png",
@@ -103,20 +96,18 @@
           "caption": "Gameplay Screenshot"
         }
       ],
-      "technology": "",
+      "cover": {
+        "image": "assets/Images/noble6-menu.png",
+        "alt": "Noble 6 Lone Wolf Survival main menu"
+      },
+      "title": "Noble 6: Lone Wolf Survival",
+      "links": [],
+      "type": "Non-Commercial Halo: Reach Fan Project",
       "video": "",
-      "links": []
+      "description": "Noble 6: Lone Wolf Survival is a non-commercial fan project developed in Unity 6 for a game jam and inspired by Halo: Reach.\n\nThe game is a top-down 3D wave-based survival shooter in which the player controls a Spartan fighting waves of Covenant enemies. The project focuses on combat systems, enemy encounters, survival mechanics, artificial intelligence, and fast-paced gameplay.",
+      "category": "featured"
     },
     {
-      "title": "Unreal Engine AI & Combat System",
-      "category": "featured",
-      "order": 30,
-      "type": "Gameplay Programming • AI • Combat",
-      "description": "Developed a collection of gameplay systems in Unreal Engine using C++ and Blueprints. The project features AI-controlled agents, weapons, projectiles, health and damage systems, team assignments, animations, and combat behaviors.\n\nThe project provided hands-on experience building gameplay systems that work together during active combat while combining Unreal Engine's programming and visual scripting tools.",
-      "cover": {
-        "image": "assets/Images/unreal-combat.png",
-        "alt": "Unreal Engine AI combat gameplay"
-      },
       "details": [
         {
           "label": "Engine",
@@ -136,6 +127,8 @@
         }
       ],
       "galleryTitle": "Additional Screenshot",
+      "technology": "",
+      "order": 30,
       "gallery": [
         {
           "image": "assets/Images/unreal-menu.png",
@@ -143,20 +136,18 @@
           "caption": "Project Menu"
         }
       ],
-      "technology": "",
+      "cover": {
+        "image": "assets/Images/unreal-combat.png",
+        "alt": "Unreal Engine AI combat gameplay"
+      },
+      "title": "Unreal Engine AI & Combat System",
+      "links": [],
+      "type": "Gameplay Programming • AI • Combat",
       "video": "",
-      "links": []
+      "description": "Developed a collection of gameplay systems in Unreal Engine using C++ and Blueprints. The project features AI-controlled agents, weapons, projectiles, health and damage systems, team assignments, animations, and combat behaviors.\n\nThe project provided hands-on experience building gameplay systems that work together during active combat while combining Unreal Engine's programming and visual scripting tools.",
+      "category": "featured"
     },
     {
-      "title": "Sorted",
-      "category": "featured",
-      "order": 40,
-      "type": "Quality Assurance • Playtesting • Pre-Release Testing",
-      "description": "I contributed to Sorted as a QA tester and playtester during its preparation for release. My work focused on testing the Steam Deck build, playing through the game to identify bugs, gameplay issues, and other problems that could affect the player experience.\n\nThis work gave me hands-on experience with the quality-assurance process involved in preparing a game for release, including testing gameplay across different parts of the game and helping evaluate the stability and functionality of the Steam Deck build.",
-      "cover": {
-        "image": "assets/Images/Sorted-Cover.png",
-        "alt": "Sorted game cover art"
-      },
       "details": [
         {
           "label": "My Role",
@@ -176,6 +167,8 @@
         }
       ],
       "galleryTitle": "Game Screenshots",
+      "technology": "",
+      "order": 40,
       "gallery": [
         {
           "image": "assets/Images/Sorted-Gameplay.png",
@@ -188,20 +181,18 @@
           "caption": "Level Results"
         }
       ],
-      "technology": "",
+      "cover": {
+        "image": "assets/Images/Sorted-Cover.png",
+        "alt": "Sorted game cover art"
+      },
+      "title": "Sorted",
+      "links": [],
+      "type": "Quality Assurance • Playtesting • Pre-Release Testing",
       "video": "",
-      "links": []
+      "description": "I contributed to Sorted as a QA tester and playtester during its preparation for release. My work focused on testing the Steam Deck build, playing through the game to identify bugs, gameplay issues, and other problems that could affect the player experience.\n\nThis work gave me hands-on experience with the quality-assurance process involved in preparing a game for release, including testing gameplay across different parts of the game and helping evaluate the stability and functionality of the Steam Deck build.",
+      "category": "featured"
     },
     {
-      "title": "Echoing Shots",
-      "category": "featured",
-      "order": 50,
-      "type": "Level Design • Environment Design • Team Development",
-      "description": "Echoing Shots was developed as part of a team project at Full Sail University, where I served primarily as the project's level designer.\n\nI was responsible for the level design throughout the game, including environment layouts, player flow, gameplay spaces, and the placement and structure of areas used during gameplay. The project helped develop my approach to designing environments around the intended player experience.",
-      "cover": {
-        "image": "assets/Images/echoing-shots-cover.png",
-        "alt": "Echoing Shots title screen"
-      },
       "details": [
         {
           "label": "My Role",
@@ -221,6 +212,8 @@
         }
       ],
       "galleryTitle": "Level Design Gallery",
+      "technology": "",
+      "order": 50,
       "gallery": [
         {
           "image": "assets/Images/echoing-shots-overview.png",
@@ -238,65 +231,72 @@
           "caption": "Fort Gameplay Area"
         }
       ],
-      "technology": "",
+      "cover": {
+        "image": "assets/Images/echoing-shots-cover.png",
+        "alt": "Echoing Shots title screen"
+      },
+      "title": "Echoing Shots",
+      "links": [],
+      "type": "Level Design • Environment Design • Team Development",
       "video": "",
-      "links": []
+      "description": "Echoing Shots was developed as part of a team project at Full Sail University, where I served primarily as the project's level designer.\n\nI was responsible for the level design throughout the game, including environment layouts, player flow, gameplay spaces, and the placement and structure of areas used during gameplay. The project helped develop my approach to designing environments around the intended player experience.",
+      "category": "featured"
     },
     {
-      "title": "A* Hex Path Planner",
-      "category": "technical",
-      "order": 60,
-      "type": "",
-      "description": "Created an A* pathfinding system for a hex-based map. The system calculates movement and heuristic costs, tracks explored nodes, and generates a path between a starting point and destination.",
-      "cover": null,
       "details": [],
       "galleryTitle": "",
-      "gallery": [],
       "technology": "C++ • Artificial Intelligence • A* Search",
+      "order": 60,
+      "gallery": [],
+      "cover": null,
+      "title": "A* Hex Path Planner",
+      "links": [],
+      "type": "",
       "video": "",
-      "links": []
+      "description": "Created an A* pathfinding system for a hex-based map. The system calculates movement and heuristic costs, tracks explored nodes, and generates a path between a starting point and destination.",
+      "category": "technical"
     },
     {
-      "title": "Brick Breaker",
-      "category": "technical",
-      "order": 70,
-      "type": "",
-      "description": "Developed a Brick Breaker-style game featuring player-controlled movement, ball interaction, collision detection, and breakable game objects.",
-      "cover": null,
       "details": [],
       "galleryTitle": "",
-      "gallery": [],
       "technology": "Game Programming • Collision Detection • Gameplay Logic",
+      "order": 70,
+      "gallery": [],
+      "cover": null,
+      "title": "Brick Breaker",
+      "links": [],
+      "type": "",
       "video": "",
-      "links": []
+      "description": "Developed a Brick Breaker-style game featuring player-controlled movement, ball interaction, collision detection, and breakable game objects.",
+      "category": "technical"
     },
     {
-      "title": "TCP Chat Server",
-      "category": "technical",
-      "order": 80,
-      "type": "",
-      "description": "Developed a TCP chat server supporting multiple connected clients, user registration and login, private and public messaging, command processing, and message logging.",
-      "cover": null,
       "details": [],
       "galleryTitle": "",
-      "gallery": [],
       "technology": "C++ • Winsock • TCP/IP • Networking",
+      "order": 80,
+      "gallery": [],
+      "cover": null,
+      "title": "TCP Chat Server",
+      "links": [],
+      "type": "",
       "video": "",
-      "links": []
+      "description": "Developed a TCP chat server supporting multiple connected clients, user registration and login, private and public messaging, command processing, and message logging.",
+      "category": "technical"
     },
     {
-      "title": "Calculator",
-      "category": "technical",
-      "order": 90,
-      "type": "",
-      "description": "Developed a calculator application supporting common mathematical operations while applying programming logic, user input handling, and application development concepts.",
-      "cover": null,
       "details": [],
       "galleryTitle": "",
-      "gallery": [],
       "technology": "Programming Logic • User Input • Application Development",
+      "order": 90,
+      "gallery": [],
+      "cover": null,
+      "title": "Calculator",
+      "links": [],
+      "type": "",
       "video": "",
-      "links": []
+      "description": "Developed a calculator application supporting common mathematical operations while applying programming logic, user input handling, and application development concepts.",
+      "category": "technical"
     }
   ]
 }
