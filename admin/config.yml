@@ -2,7 +2,7 @@
   "backend": {
     "name": "github",
     "repo": "PsychicX720/GameDev-ComputerScience-Portfolio",
-    "branch": "cms-development",
+    "branch": "main",
     "base_url": "https://api.netlify.com",
     "auth_endpoint": "auth",
     "site_domain": "gamedev-computerscience-portfolio.netlify.app",
