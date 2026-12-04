@@ -122,7 +122,8 @@
                     {
                       "label": "Image",
                       "name": "image",
-                      "widget": "image"
+                      "widget": "image",
+                      "required": false
                     },
                     {
                       "label": "Alt",
