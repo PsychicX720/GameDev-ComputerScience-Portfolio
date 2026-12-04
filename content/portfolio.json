@@ -32,6 +32,70 @@
     {
       "details": [
         {
+          "value": "Level Design & Gameplay Development",
+          "label": "My Role"
+        },
+        {
+          "label": "Engine",
+          "value": "Unreal Engine 5.8"
+        },
+        {
+          "label": "Development",
+          "value": "C++ & Blueprints"
+        },
+        {
+          "label": "Project",
+          "value": "Team Development"
+        },
+        {
+          "label": "Status",
+          "value": "In Development — Demo Target: January 2027"
+        },
+        {
+          "label": "Contributions",
+          "value": "Environments, Tools, Gameplay Systems, Narrative & Bug Fixes"
+        }
+      ],
+      "galleryTitle": "Level Design & Gameplay Contributions",
+      "technology": "Unreal Engine • C++ • Blueprints • Chaos Destruction • Field Systems",
+      "order": 5,
+      "gallery": [
+        {
+          "image": "assets/uploads/screenshot-2026-11-15-234001.png",
+          "caption": "Environment Layout"
+        },
+        {
+          "image": "assets/uploads/screenshot-2026-11-10-023211.png",
+          "caption": "Environment Layout"
+        },
+        {
+          "image": "assets/uploads/screenshot-2026-12-02-074555.png",
+          "alt": "",
+          "caption": "Melee Weapons & Equipment"
+        },
+        {
+          "image": "assets/uploads/screenshot-2026-11-22-011559.png",
+          "caption": "Interactive Tools — Radiation Detection & Compass"
+        }
+      ],
+      "cover": {
+        "image": "assets/uploads/duck-ai-image-2026-10-05-21-46.jpeg",
+        "alt": "Temporary AI generated game cover art"
+      },
+      "title": "Rainfall",
+      "links": [
+        {
+          "label": "Itch.io / Rainfall",
+          "url": "https://freezedriedstrawberries.itch.io/rainfall"
+        }
+      ],
+      "type": "Open-World Survival • Level Design • Gameplay Systems • Team Project",
+      "description": "Rainfall is an open-world, post-apocalyptic survival game with building mechanics and a story-driven mystery. Players must survive, construct shelters, explore their surroundings, and uncover how they arrived in the unfamiliar world where they awaken.\n\nMy primary responsibility is level design, including environment layout and asset placement. I am currently developing an entirely new level with updated assets and improved visual quality. Alongside this work, I contribute gameplay systems, interactive tools, environmental effects, narrative content, and fixes across the team’s development efforts.\n\nMy contributions include radiation-detection tools with animated needles, a compass, collectible letters, damage and loot zones, pickup physics, sleep mechanics, and supporting UI effects. I have also worked on melee weapons, tool-swing animations, equipment placement in the player’s hands, and a functional torch. For tree chopping, I implemented a system that replaces foliage instances with matching interactive tree assets when needed to limit performance costs.\n\nI have used Unreal Engine’s Chaos Destruction and Field Systems to create destructible assets, and developed a meteor explosion with accompanying visual effects. My narrative work includes an origin story and a 22-chapter backstory centered on Mara Voss, a character players will encounter. I also troubleshoot issues across shared systems, including resolving an engine crash associated with the canteen.\n\nRainfall is currently in development. The team is targeting a demo release on itch.io and Steam by the end of January 2027.",
+      "category": "featured"
+    },
+    {
+      "details": [
+        {
           "label": "Engine",
           "value": "Unity 6"
         },
@@ -299,70 +363,6 @@
       "video": "",
       "description": "Developed a calculator application supporting common mathematical operations while applying programming logic, user input handling, and application development concepts.",
       "category": "technical"
-    },
-    {
-      "details": [
-        {
-          "value": "Level Design & Gameplay Development",
-          "label": "My Role"
-        },
-        {
-          "label": "Engine",
-          "value": "Unreal Engine 5.8"
-        },
-        {
-          "label": "Development",
-          "value": "C++ & Blueprints"
-        },
-        {
-          "label": "Project",
-          "value": "Team Development"
-        },
-        {
-          "label": "Status",
-          "value": "In Development — Demo Target: January 2027"
-        },
-        {
-          "label": "Contributions",
-          "value": "Environments, Tools, Gameplay Systems, Narrative & Bug Fixes"
-        }
-      ],
-      "galleryTitle": "Level Design & Gameplay Contributions",
-      "technology": "Unreal Engine • C++ • Blueprints • Chaos Destruction • Field Systems",
-      "order": 5,
-      "gallery": [
-        {
-          "image": "assets/uploads/screenshot-2026-11-15-234001.png",
-          "caption": "Environment Layout"
-        },
-        {
-          "image": "assets/uploads/screenshot-2026-11-10-023211.png",
-          "caption": "Environment Layout"
-        },
-        {
-          "image": "assets/uploads/screenshot-2026-12-02-074555.png",
-          "alt": "",
-          "caption": "Melee Weapons & Equipment"
-        },
-        {
-          "image": "assets/uploads/screenshot-2026-11-22-011559.png",
-          "caption": "Interactive Tools — Radiation Detection & Compass"
-        }
-      ],
-      "cover": {
-        "image": "assets/uploads/duck-ai-image-2026-10-05-21-46.jpeg",
-        "alt": "Temporary AI generated game cover art"
-      },
-      "title": "Rainfall",
-      "links": [
-        {
-          "label": "Itch.io / Rainfall",
-          "url": "https://freezedriedstrawberries.itch.io/rainfall"
-        }
-      ],
-      "type": "Open-World Survival • Level Design • Gameplay Systems • Team Project",
-      "description": "Rainfall is an open-world, post-apocalyptic survival game with building mechanics and a story-driven mystery. Players must survive, construct shelters, explore their surroundings, and uncover how they arrived in the unfamiliar world where they awaken.\n\nMy primary responsibility is level design, including environment layout and asset placement. I am currently developing an entirely new level with updated assets and improved visual quality. Alongside this work, I contribute gameplay systems, interactive tools, environmental effects, narrative content, and fixes across the team’s development efforts.\n\nMy contributions include radiation-detection tools with animated needles, a compass, collectible letters, damage and loot zones, pickup physics, sleep mechanics, and supporting UI effects. I have also worked on melee weapons, tool-swing animations, equipment placement in the player’s hands, and a functional torch. For tree chopping, I implemented a system that replaces foliage instances with matching interactive tree assets when needed to limit performance costs.\n\nI have used Unreal Engine’s Chaos Destruction and Field Systems to create destructible assets, and developed a meteor explosion with accompanying visual effects. My narrative work includes an origin story and a 22-chapter backstory centered on Mara Voss, a character players will encounter. I also troubleshoot issues across shared systems, including resolving an engine crash associated with the canteen.\n\nRainfall is currently in development. The team is targeting a demo release on itch.io and Steam by the end of January 2027.",
-      "category": "featured"
     }
   ]
 }
