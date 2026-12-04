@@ -1,0 +1,304 @@
+{
+  "name": "Nicholas Burtram",
+  "subtitle": "Game Developer | Programmer | Software Developer",
+  "intro": "Game developer focused on gameplay programming, level design, artificial intelligence, and creating engaging interactive experiences.",
+  "about": "I am a game developer, programmer, and software developer graduating from Full Sail University. I have experience with C++, C#, Java, Unreal Engine 5, Unity, artificial intelligence, networking, and gameplay development.\n\nI particularly enjoy level design, gameplay behavior, and developing level concepts. I enjoy combining programming and design to create engaging gameplay experiences, from building gameplay systems and AI behaviors to designing the environments in which those systems come together.",
+  "aboutPhoto": "assets/uploads/personal-portrait.jpg",
+  "aboutPhotoCrop": "{\"x\":44.36843149285568,\"y\":15.255622673389299,\"zoom\":1.95}",
+  "skills": [
+    "C++",
+    "C#",
+    "Java",
+    "Unreal Engine 5",
+    "Unity 6",
+    "Blueprints",
+    "Artificial Intelligence",
+    "A* Pathfinding",
+    "Gameplay Programming",
+    "Level Design",
+    "Gameplay Behavior",
+    "Level Concepts",
+    "Multiplayer Development",
+    "TCP/IP Networking",
+    "Git & GitHub",
+    "Visual Studio",
+    "Object-Oriented Programming"
+  ],
+  "contactText": "Interested in discussing game development, programming opportunities, or my projects? Feel free to contact me by email.",
+  "email": "nick11@windstream.net",
+  "contactLabel": "Contact Me",
+  "footer": "© 2026 Nicholas Burtram | Game Development Portfolio",
+  "projects": [
+    {
+      "details": [
+        {
+          "label": "Engine",
+          "value": "Unity 6"
+        },
+        {
+          "label": "Language",
+          "value": "C#"
+        },
+        {
+          "label": "Systems",
+          "value": "AI & Multiplayer"
+        },
+        {
+          "label": "Focus",
+          "value": "Gameplay Development"
+        }
+      ],
+      "galleryTitle": "Gameplay",
+      "technology": "",
+      "order": 10,
+      "gallery": [
+        {
+          "image": "assets/Images/misreflection-gameplay.png",
+          "alt": "Misreflection mirror maze gameplay",
+          "caption": "Mirror-Maze Gameplay"
+        }
+      ],
+      "cover": {
+        "image": "assets/Images/misreflection-menu.png",
+        "alt": "Misreflection main menu"
+      },
+      "title": "Misreflection",
+      "links": [],
+      "type": "Game Development • AI • Multiplayer",
+      "video": "",
+      "description": "Developed in Unity 6, Misreflection is a mirror-maze game featuring AI-controlled opponents for single-player gameplay, character customization, and online multiplayer functionality for playing with friends.\n\nThe project combines maze-based level design, artificial intelligence, player customization, and multiplayer gameplay systems to create an environment where reflections and navigation are central parts of the experience.",
+      "category": "featured"
+    },
+    {
+      "details": [
+        {
+          "label": "Engine",
+          "value": "Unity 6"
+        },
+        {
+          "label": "Language",
+          "value": "C#"
+        },
+        {
+          "label": "Genre",
+          "value": "Wave-Based Survival Shooter"
+        },
+        {
+          "label": "Focus",
+          "value": "Gameplay Programming & AI"
+        }
+      ],
+      "galleryTitle": "Gameplay",
+      "technology": "",
+      "order": 20,
+      "gallery": [
+        {
+          "image": "assets/Images/noble6-gameplay.png",
+          "alt": "Noble 6 Lone Wolf Survival gameplay",
+          "caption": "Gameplay Screenshot"
+        }
+      ],
+      "cover": {
+        "image": "assets/Images/noble6-menu.png",
+        "alt": "Noble 6 Lone Wolf Survival main menu"
+      },
+      "title": "Noble 6: Lone Wolf Survival",
+      "links": [],
+      "type": "Non-Commercial Halo: Reach Fan Project",
+      "video": "",
+      "description": "Noble 6: Lone Wolf Survival is a non-commercial fan project developed in Unity 6 for a game jam and inspired by Halo: Reach.\n\nThe game is a top-down 3D wave-based survival shooter in which the player controls a Spartan fighting waves of Covenant enemies. The project focuses on combat systems, enemy encounters, survival mechanics, artificial intelligence, and fast-paced gameplay.",
+      "category": "featured"
+    },
+    {
+      "details": [
+        {
+          "label": "Engine",
+          "value": "Unreal Engine 5"
+        },
+        {
+          "label": "Development",
+          "value": "C++ & Blueprints"
+        },
+        {
+          "label": "Systems",
+          "value": "AI, Combat & Damage"
+        },
+        {
+          "label": "Focus",
+          "value": "Gameplay Programming"
+        }
+      ],
+      "galleryTitle": "Additional Screenshot",
+      "technology": "",
+      "order": 30,
+      "gallery": [
+        {
+          "image": "assets/Images/unreal-menu.png",
+          "alt": "Unreal Engine project menu",
+          "caption": "Project Menu"
+        }
+      ],
+      "cover": {
+        "image": "assets/Images/unreal-combat.png",
+        "alt": "Unreal Engine AI combat gameplay"
+      },
+      "title": "Unreal Engine AI & Combat System",
+      "links": [],
+      "type": "Gameplay Programming • AI • Combat",
+      "video": "",
+      "description": "Developed a collection of gameplay systems in Unreal Engine using C++ and Blueprints. The project features AI-controlled agents, weapons, projectiles, health and damage systems, team assignments, animations, and combat behaviors.\n\nThe project provided hands-on experience building gameplay systems that work together during active combat while combining Unreal Engine's programming and visual scripting tools.",
+      "category": "featured"
+    },
+    {
+      "details": [
+        {
+          "label": "My Role",
+          "value": "QA Tester / Playtester"
+        },
+        {
+          "label": "Platform Tested",
+          "value": "Steam Deck"
+        },
+        {
+          "label": "Focus",
+          "value": "Gameplay & Bug Testing"
+        },
+        {
+          "label": "Stage",
+          "value": "Pre-Release Testing"
+        }
+      ],
+      "galleryTitle": "Game Screenshots",
+      "technology": "",
+      "order": 40,
+      "gallery": [
+        {
+          "image": "assets/Images/Sorted-Gameplay.png",
+          "alt": "Sorted gameplay",
+          "caption": "Gameplay"
+        },
+        {
+          "image": "assets/Images/Sorted-EndScreen.png",
+          "alt": "Sorted level results screen",
+          "caption": "Level Results"
+        }
+      ],
+      "cover": {
+        "image": "assets/Images/Sorted-Cover.png",
+        "alt": "Sorted game cover art"
+      },
+      "title": "Sorted",
+      "links": [],
+      "type": "Quality Assurance • Playtesting • Pre-Release Testing",
+      "video": "",
+      "description": "I contributed to Sorted as a QA tester and playtester during its preparation for release. My work focused on testing the Steam Deck build, playing through the game to identify bugs, gameplay issues, and other problems that could affect the player experience.\n\nThis work gave me hands-on experience with the quality-assurance process involved in preparing a game for release, including testing gameplay across different parts of the game and helping evaluate the stability and functionality of the Steam Deck build.",
+      "category": "featured"
+    },
+    {
+      "details": [
+        {
+          "label": "My Role",
+          "value": "Level Designer"
+        },
+        {
+          "label": "Engine",
+          "value": "Unity"
+        },
+        {
+          "label": "Focus",
+          "value": "Environment & Level Design"
+        },
+        {
+          "label": "Development",
+          "value": "Team Project"
+        }
+      ],
+      "galleryTitle": "Level Design Gallery",
+      "technology": "",
+      "order": 50,
+      "gallery": [
+        {
+          "image": "assets/Images/echoing-shots-overview.png",
+          "alt": "Echoing Shots full level overview",
+          "caption": "Level Overview"
+        },
+        {
+          "image": "assets/Images/echoing-shots-statue.png",
+          "alt": "Echoing Shots statue area",
+          "caption": "Environment Landmark"
+        },
+        {
+          "image": "assets/Images/echoing-shots-fort.png",
+          "alt": "Echoing Shots fort level area",
+          "caption": "Fort Gameplay Area"
+        }
+      ],
+      "cover": {
+        "image": "assets/Images/echoing-shots-cover.png",
+        "alt": "Echoing Shots title screen"
+      },
+      "title": "Echoing Shots",
+      "links": [],
+      "type": "Level Design • Environment Design • Team Development",
+      "video": "",
+      "description": "Echoing Shots was developed as part of a team project at Full Sail University, where I served primarily as the project's level designer.\n\nI was responsible for the level design throughout the game, including environment layouts, player flow, gameplay spaces, and the placement and structure of areas used during gameplay. The project helped develop my approach to designing environments around the intended player experience.",
+      "category": "featured"
+    },
+    {
+      "details": [],
+      "galleryTitle": "",
+      "technology": "C++ • Artificial Intelligence • A* Search",
+      "order": 60,
+      "gallery": [],
+      "cover": null,
+      "title": "A* Hex Path Planner",
+      "links": [],
+      "type": "",
+      "video": "",
+      "description": "Created an A* pathfinding system for a hex-based map. The system calculates movement and heuristic costs, tracks explored nodes, and generates a path between a starting point and destination.",
+      "category": "technical"
+    },
+    {
+      "details": [],
+      "galleryTitle": "",
+      "technology": "Game Programming • Collision Detection • Gameplay Logic",
+      "order": 70,
+      "gallery": [],
+      "cover": null,
+      "title": "Brick Breaker",
+      "links": [],
+      "type": "",
+      "video": "",
+      "description": "Developed a Brick Breaker-style game featuring player-controlled movement, ball interaction, collision detection, and breakable game objects.",
+      "category": "technical"
+    },
+    {
+      "details": [],
+      "galleryTitle": "",
+      "technology": "C++ • Winsock • TCP/IP • Networking",
+      "order": 80,
+      "gallery": [],
+      "cover": null,
+      "title": "TCP Chat Server",
+      "links": [],
+      "type": "",
+      "video": "",
+      "description": "Developed a TCP chat server supporting multiple connected clients, user registration and login, private and public messaging, command processing, and message logging.",
+      "category": "technical"
+    },
+    {
+      "details": [],
+      "galleryTitle": "",
+      "technology": "Programming Logic • User Input • Application Development",
+      "order": 90,
+      "gallery": [],
+      "cover": null,
+      "title": "Calculator",
+      "links": [],
+      "type": "",
+      "video": "",
+      "description": "Developed a calculator application supporting common mathematical operations while applying programming logic, user input handling, and application development concepts.",
+      "category": "technical"
+    }
+  ]
+}

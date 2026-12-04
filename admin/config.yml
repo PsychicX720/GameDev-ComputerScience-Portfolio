@@ -1,0 +1,243 @@
+{
+  "backend": {
+    "name": "github",
+    "repo": "PsychicX720/GameDev-ComputerScience-Portfolio",
+    "branch": "main",
+    "base_url": "https://api.netlify.com",
+    "auth_endpoint": "auth",
+    "site_domain": "gamedev-computerscience-portfolio.netlify.app",
+    "auth_scope": "public_repo"
+  },
+  "media_folder": "assets/uploads",
+  "public_folder": "assets/uploads",
+  "publish_mode": "simple",
+  "collections": [
+    {
+      "name": "portfolio",
+      "label": "Portfolio",
+      "files": [
+        {
+          "name": "portfolio",
+          "label": "Portfolio content",
+          "file": "content/portfolio.json",
+          "format": "json",
+          "fields": [
+            {
+              "label": "Name",
+              "name": "name",
+              "widget": "string"
+            },
+            {
+              "label": "Subtitle",
+              "name": "subtitle",
+              "widget": "string"
+            },
+            {
+              "label": "Intro",
+              "name": "intro",
+              "widget": "text"
+            },
+            {
+              "label": "About",
+              "name": "about",
+              "widget": "text"
+            },
+            {
+              "label": "About Photo",
+              "name": "aboutPhoto",
+              "widget": "image",
+              "required": false,
+              "hint": "Upload or replace your portrait. Remove the image to hide it."
+            },
+            {
+              "label": "Position Your Photo",
+              "name": "aboutPhotoCrop",
+              "widget": "portrait-position",
+              "required": false
+            },
+            {
+              "label": "About Photo Description",
+              "name": "aboutPhotoAlt",
+              "widget": "string",
+              "required": false,
+              "default": "Portrait of Nicholas Burtram"
+            },
+            {
+              "label": "Skills",
+              "name": "skills",
+              "widget": "list",
+              "field": {
+                "label": "Skill",
+                "name": "skill",
+                "widget": "string"
+              }
+            },
+            {
+              "label": "Contact Text",
+              "name": "contactText",
+              "widget": "text"
+            },
+            {
+              "label": "Email",
+              "name": "email",
+              "widget": "string"
+            },
+            {
+              "label": "Contact Label",
+              "name": "contactLabel",
+              "widget": "string"
+            },
+            {
+              "label": "Footer",
+              "name": "footer",
+              "widget": "string"
+            },
+            {
+              "label": "Projects",
+              "name": "projects",
+              "widget": "list",
+              "summary": "{{fields.title}} — {{fields.category}}",
+              "fields": [
+                {
+                  "label": "Title",
+                  "name": "title",
+                  "widget": "string"
+                },
+                {
+                  "label": "Category",
+                  "name": "category",
+                  "widget": "select",
+                  "options": [
+                    "featured",
+                    "technical",
+                    "shipped"
+                  ]
+                },
+                {
+                  "label": "Order",
+                  "name": "order",
+                  "widget": "number",
+                  "value_type": "int",
+                  "min": 0,
+                  "default": 100,
+                  "hint": "Lower numbers appear first within each category."
+                },
+                {
+                  "label": "Type",
+                  "name": "type",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "label": "Description",
+                  "name": "description",
+                  "widget": "text"
+                },
+                {
+                  "label": "Cover",
+                  "name": "cover",
+                  "widget": "object",
+                  "required": false,
+                  "fields": [
+                    {
+                      "label": "Image",
+                      "name": "image",
+                      "widget": "image",
+                      "required": false
+                    },
+                    {
+                      "label": "Alt",
+                      "name": "alt",
+                      "widget": "string",
+                      "required": false
+                    }
+                  ]
+                },
+                {
+                  "label": "Details",
+                  "name": "details",
+                  "widget": "list",
+                  "required": false,
+                  "fields": [
+                    {
+                      "label": "Label",
+                      "name": "label",
+                      "widget": "string"
+                    },
+                    {
+                      "label": "Value",
+                      "name": "value",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "label": "Gallery Title",
+                  "name": "galleryTitle",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "label": "Gallery",
+                  "name": "gallery",
+                  "widget": "list",
+                  "required": false,
+                  "fields": [
+                    {
+                      "label": "Image",
+                      "name": "image",
+                      "widget": "image"
+                    },
+                    {
+                      "label": "Alt",
+                      "name": "alt",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "label": "Caption",
+                      "name": "caption",
+                      "widget": "string",
+                      "required": false
+                    }
+                  ]
+                },
+                {
+                  "label": "Technology",
+                  "name": "technology",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "label": "Video",
+                  "name": "video",
+                  "widget": "string",
+                  "required": false,
+                  "hint": "Full HTTPS YouTube watch, short, embed or youtu.be URL."
+                },
+                {
+                  "label": "Links",
+                  "name": "links",
+                  "widget": "list",
+                  "required": false,
+                  "fields": [
+                    {
+                      "label": "Label",
+                      "name": "label",
+                      "widget": "string"
+                    },
+                    {
+                      "label": "Url",
+                      "name": "url",
+                      "widget": "string"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
