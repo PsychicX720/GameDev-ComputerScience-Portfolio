@@ -83,8 +83,8 @@
         }
       ],
       "cover": {
-        "image": "assets/uploads/duck-ai-image-2026-10-05-21-46.jpeg",
-        "alt": "Temporary AI generated game cover art"
+        "image": "assets/uploads/newrainfallcoverphoto.png",
+        "alt": "Cover art"
       },
       "title": "Rainfall",
       "links": [
@@ -162,24 +162,53 @@
       ],
       "galleryTitle": "Gameplay",
       "technology": "",
-      "order": 20,
+      "order": 2,
       "gallery": [
         {
-          "image": "assets/Images/noble6-gameplay.png",
+          "image": "assets/uploads/screenshot-2026-12-10-215235.png",
           "alt": "Noble 6 Lone Wolf Survival gameplay",
           "caption": "Gameplay Screenshot"
+        },
+        {
+          "image": "assets/uploads/screenshot-2026-12-09-222533.png",
+          "caption": "Credits"
+        },
+        {
+          "image": "assets/uploads/screenshot-2026-12-10-215249.png",
+          "caption": "Settings Menu"
+        },
+        {
+          "image": "assets/uploads/screenshot-2026-12-11-005409.png",
+          "alt": "Environment Layout"
+        },
+        {
+          "image": "assets/uploads/screenshot-2026-12-12-144347.png",
+          "caption": "Gameplay"
+        },
+        {
+          "image": "assets/uploads/screenshot-2026-12-12-144255.png",
+          "caption": "Multiplayer Lobby"
+        },
+        {
+          "image": "assets/uploads/screenshot-2026-12-12-141115.png",
+          "caption": "Gameplay"
         }
       ],
       "cover": {
-        "image": "assets/Images/noble6-menu.png",
-        "alt": "Noble 6 Lone Wolf Survival main menu"
+        "image": "assets/uploads/noble-6-game-bg.png",
+        "alt": "Noble 6 Lone Wolf Survival Cover Photo"
       },
       "title": "Noble 6: Lone Wolf Survival",
-      "links": [],
+      "links": [
+        {
+          "label": "Itch.io (Click to play the game!)",
+          "url": "https://nickburtram.itch.io/noble-6-lone-wolf-survival-a-halo-fan-game"
+        }
+      ],
       "type": "Non-Commercial Halo: Reach Fan Project",
       "video": "",
-      "description": "Noble 6: Lone Wolf Survival is a non-commercial fan project developed in Unity 6 for a game jam and inspired by Halo: Reach.\n\nThe game is a top-down 3D wave-based survival shooter in which the player controls a Spartan fighting waves of Covenant enemies. The project focuses on combat systems, enemy encounters, survival mechanics, artificial intelligence, and fast-paced gameplay.",
-      "category": "featured"
+      "description": "Inspired by Halo: Reach’s final mission, Noble 6: Lone Wolf Survival is an unofficial, fan-made top-down survival shooter. Fight alone or team up with friends in 2–4-player online co-op against increasingly dangerous waves of Covenant enemies.\n\nBattle through a dusty, rocky battlefield, scavenge weapons from fallen enemies, and make every grenade count. Just when you think you have the situation under control, incoming Phantoms deliver Hunters to put your squad to the test.\n\nFeatures\nSingle-player survival and 2–4-player online co-op.\nIncreasingly challenging waves of Grunts, Jackals, and Elites.\nSpecial Hunter encounters delivered by Phantom dropships.\nHuman and Covenant weapons, including the limited-ammo shotgun.\nFrag and sticky plasma grenades.\nHealth packs, temporary overshields, and supply-pod drops.\nCustomizable armor colors.\nSeparate local high-score boards for single-player and multiplayer, ranked by waves completed.\nKeyboard/mouse and controller support.\nIn co-op, fallen players can spectate their teammates and return at the next regular wave. Keep someone standing—when the entire squad falls, the run ends.\n\nEarly Access — Version 0.1.0\nThis game is still being developed. Bugs, balance changes, and rough edges are expected, and player feedback will help shape future updates.\n\nFound a problem? Leave a comment describing what happened, whether you were playing solo or multiplayer, and any steps that reproduce it. Screenshots or videos are especially helpful.\n\n(Side Note: I am aware there is no audio. We are actively working on that issue.)\n\nHow many waves can you survive?\n\nAn unofficial Halo fan project by Nicholas Burtram. Not affiliated with or endorsed by Microsoft, Xbox, Halo Studios, or Methodical Games.",
+      "category": "shipped"
     },
     {
       "details": [
