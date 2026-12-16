@@ -203,10 +203,14 @@
         {
           "label": "Itch.io (Click to play the game!)",
           "url": "https://nickburtram.itch.io/noble-6-lone-wolf-survival-a-halo-fan-game"
+        },
+        {
+          "label": "Release Trailer",
+          "url": "https://youtu.be/ujCuInUt0vU?si=iNyhPiSEFiCS62Lu"
         }
       ],
       "type": "Non-Commercial Halo: Reach Fan Project",
-      "video": "",
+      "video": "https://youtu.be/ujCuInUt0vU?si=iNyhPiSEFiCS62Lu",
       "description": "Inspired by Halo: Reach’s final mission, Noble 6: Lone Wolf Survival is an unofficial, fan-made top-down survival shooter. Fight alone or team up with friends in 2–4-player online co-op against increasingly dangerous waves of Covenant enemies.\n\nBattle through a dusty, rocky battlefield, scavenge weapons from fallen enemies, and make every grenade count. Just when you think you have the situation under control, incoming Phantoms deliver Hunters to put your squad to the test.\n\nFeatures\nSingle-player survival and 2–4-player online co-op.\nIncreasingly challenging waves of Grunts, Jackals, and Elites.\nSpecial Hunter encounters delivered by Phantom dropships.\nHuman and Covenant weapons, including the limited-ammo shotgun.\nFrag and sticky plasma grenades.\nHealth packs, temporary overshields, and supply-pod drops.\nCustomizable armor colors.\nSeparate local high-score boards for single-player and multiplayer, ranked by waves completed.\nKeyboard/mouse and controller support.\nIn co-op, fallen players can spectate their teammates and return at the next regular wave. Keep someone standing—when the entire squad falls, the run ends.\n\nEarly Access — Version 0.1.0\nThis game is still being developed. Bugs, balance changes, and rough edges are expected, and player feedback will help shape future updates.\n\nFound a problem? Leave a comment describing what happened, whether you were playing solo or multiplayer, and any steps that reproduce it. Screenshots or videos are especially helpful.\n\n(Side Note: I am aware there is no audio. We are actively working on that issue.)\n\nHow many waves can you survive?\n\nAn unofficial Halo fan project by Nicholas Burtram. Not affiliated with or endorsed by Microsoft, Xbox, Halo Studios, or Methodical Games.",
       "category": "shipped"
     },
