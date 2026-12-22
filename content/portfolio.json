@@ -53,7 +53,7 @@
         },
         {
           "label": "Contributions",
-          "value": "Environments, Tools, Gameplay Systems, Narrative & Bug Fixes"
+          "value": "Environments, Tools, Gameplay Systems, MetaHuman Character Creation, Narrative & Bug Fixes"
         }
       ],
       "galleryTitle": "Level Design & Gameplay Contributions",
@@ -61,11 +61,15 @@
       "order": 5,
       "gallery": [
         {
-          "image": "assets/uploads/screenshot-2026-11-15-234001.png",
+          "image": "assets/uploads/04-rainfall-shaded-bank.png",
           "caption": "Environment Layout"
         },
         {
-          "image": "assets/uploads/screenshot-2026-11-10-023211.png",
+          "image": "assets/uploads/02-rainfall-river-valley.png",
+          "caption": "Environment Layout"
+        },
+        {
+          "image": "assets/uploads/03-rainfall-forest-approach.png",
           "caption": "Environment Layout"
         },
         {
@@ -76,10 +80,6 @@
         {
           "image": "assets/uploads/screenshot-2026-11-22-011559.png",
           "caption": "Interactive Tools — Radiation Detection & Compass"
-        },
-        {
-          "image": "assets/uploads/screenshot-2026-12-04-155302.png",
-          "caption": "Environment Layout"
         }
       ],
       "cover": {
@@ -125,17 +125,67 @@
       "order": 10,
       "gallery": [
         {
-          "image": "assets/Images/misreflection-gameplay.png",
+          "image": "assets/uploads/11-final-stretch.jpg",
           "alt": "Misreflection mirror maze gameplay",
-          "caption": "Mirror-Maze Gameplay"
+          "caption": "Running for the Exit"
+        },
+        {
+          "image": "assets/uploads/12-victory.jpg",
+          "alt": "Misreflection mirror maze gameplay",
+          "caption": "Victory!"
+        },
+        {
+          "image": "assets/uploads/10-glass-thorns.jpg",
+          "alt": "Misreflection mirror maze gameplay",
+          "caption": "Glass Thorns Attack"
+        },
+        {
+          "image": "assets/uploads/06-true-reflection.jpg",
+          "alt": "Misreflection mirror maze gameplay",
+          "caption": "True Reflection"
+        },
+        {
+          "alt": "Misreflection mirror maze gameplay",
+          "image": "assets/uploads/07-false-reflection.jpg",
+          "caption": "False Reflection"
+        },
+        {
+          "image": "assets/uploads/09-shove.jpg",
+          "alt": "Misreflection mirror maze gameplay",
+          "caption": "Shove!"
+        },
+        {
+          "image": "assets/uploads/05-suit-colors.jpg",
+          "alt": "Misreflection mirror maze gameplay",
+          "caption": "Customizable Character"
+        },
+        {
+          "image": "assets/uploads/02-pursuit.jpg",
+          "alt": "Misreflection mirror maze gameplay",
+          "caption": "Pursuit"
+        },
+        {
+          "image": "assets/uploads/03-infinity.jpg",
+          "alt": "Misreflection mirror maze gameplay",
+          "caption": "Mirror Maze Hallway"
+        },
+        {
+          "image": "assets/uploads/04-echo-pulse.jpg",
+          "alt": "Misreflection mirror maze gameplay",
+          "caption": "Echo Pulse Effect"
         }
       ],
       "cover": {
-        "image": "assets/Images/misreflection-menu.png",
+        "image": "assets/uploads/misreflectioncoverimage.jpg",
         "alt": "Misreflection main menu"
       },
       "title": "Misreflection",
-      "links": [],
+      "links": [
+        {
+          "label": "Official Gameplay Trailer",
+          "url": "https://youtu.be/_z3RoE1B8U8?si=q_KGccxyKdDAnPKH"
+        }
+      ],
       "type": "Game Development • AI • Multiplayer",
       "video": "",
       "description": "Developed in Unity 6, Misreflection is a mirror-maze game featuring AI-controlled opponents for single-player gameplay, character customization, and online multiplayer functionality for playing with friends.\n\nThe project combines maze-based level design, artificial intelligence, player customization, and multiplayer gameplay systems to create an environment where reflections and navigation are central parts of the experience.",
@@ -182,16 +232,32 @@
           "alt": "Environment Layout"
         },
         {
-          "image": "assets/uploads/screenshot-2026-12-12-144347.png",
-          "caption": "Gameplay"
+          "image": "assets/uploads/armory_preview.png",
+          "caption": "Weapons"
         },
         {
           "image": "assets/uploads/screenshot-2026-12-12-144255.png",
           "caption": "Multiplayer Lobby"
         },
         {
-          "image": "assets/uploads/screenshot-2026-12-12-141115.png",
+          "image": "assets/uploads/vanguard_gameplay_125.png",
           "caption": "Gameplay"
+        },
+        {
+          "image": "assets/uploads/elite_armor.png",
+          "caption": "Elite AI-Generated Model"
+        },
+        {
+          "image": "assets/uploads/grunt_study.png",
+          "caption": "Grunt AI-Generated Model"
+        },
+        {
+          "image": "assets/uploads/hunter_study.png",
+          "caption": "Hunter AI-Generated Model"
+        },
+        {
+          "image": "assets/uploads/jackal_study.png",
+          "caption": "Jackyl AI-Generated Model"
         }
       ],
       "cover": {
@@ -211,7 +277,7 @@
       ],
       "type": "Non-Commercial Halo: Reach Fan Project",
       "video": "https://youtu.be/ujCuInUt0vU?si=iNyhPiSEFiCS62Lu",
-      "description": "Inspired by Halo: Reach’s final mission, Noble 6: Lone Wolf Survival is an unofficial, fan-made top-down survival shooter. Fight alone or team up with friends in 2–4-player online co-op against increasingly dangerous waves of Covenant enemies.\n\nBattle through a dusty, rocky battlefield, scavenge weapons from fallen enemies, and make every grenade count. Just when you think you have the situation under control, incoming Phantoms deliver Hunters to put your squad to the test.\n\nFeatures\nSingle-player survival and 2–4-player online co-op.\nIncreasingly challenging waves of Grunts, Jackals, and Elites.\nSpecial Hunter encounters delivered by Phantom dropships.\nHuman and Covenant weapons, including the limited-ammo shotgun.\nFrag and sticky plasma grenades.\nHealth packs, temporary overshields, and supply-pod drops.\nCustomizable armor colors.\nSeparate local high-score boards for single-player and multiplayer, ranked by waves completed.\nKeyboard/mouse and controller support.\nIn co-op, fallen players can spectate their teammates and return at the next regular wave. Keep someone standing—when the entire squad falls, the run ends.\n\nEarly Access — Version 0.1.0\nThis game is still being developed. Bugs, balance changes, and rough edges are expected, and player feedback will help shape future updates.\n\nFound a problem? Leave a comment describing what happened, whether you were playing solo or multiplayer, and any steps that reproduce it. Screenshots or videos are especially helpful.\n\n(Side Note: I am aware there is no audio. We are actively working on that issue.)\n\nHow many waves can you survive?\n\nAn unofficial Halo fan project by Nicholas Burtram. Not affiliated with or endorsed by Microsoft, Xbox, Halo Studios, or Methodical Games.",
+      "description": "Inspired by Halo: Reach’s final mission, Noble 6: Lone Wolf Survival is an unofficial, fan-made top-down survival shooter. Fight alone or team up with friends in 2–4-player online co-op against increasingly dangerous waves of Covenant enemies.\n\nBattle through a dusty, rocky battlefield, scavenge weapons from fallen enemies, and make every grenade count. Just when you think you have the situation under control, incoming Phantoms deliver Hunters to put your squad to the test.\n\nFeatures\nSingle-player survival and 2–4-player online co-op.\nIncreasingly challenging waves of Grunts, Jackals, and Elites.\nSpecial Hunter encounters delivered by Phantom dropships.\nHuman and Covenant weapons, including the limited-ammo shotgun.\nFrag and sticky plasma grenades.\nHealth packs, temporary overshields, ammo crates, weapon racks, and supply-pod drops.\nCustomizable armor colors.\nSeparate local high-score boards for single-player and multiplayer, ranked by waves completed.\nKeyboard/mouse and controller support.\nIn co-op, fallen players can spectate their teammates and return at the next regular wave. Keep someone standing—when the entire squad falls, the run ends.\n\nEarly Access — Version 0.1.0\nThis game is still being developed. Bugs, balance changes, and rough edges are expected, and player feedback will help shape future updates.\n\nFound a problem? Leave a comment describing what happened, whether you were playing solo or multiplayer, and any steps that reproduce it. Screenshots or videos are especially helpful.\n\n(Side Note: I am aware there is no audio. We are actively working on that issue.)\n\nHow many waves can you survive?\n\nAn unofficial Halo fan project by Nicholas Burtram. Not affiliated with or endorsed by Microsoft, Xbox, Halo Studios, or Methodical Games.",
       "category": "shipped"
     },
     {
